@@ -1,0 +1,18 @@
+{
+	"name": "plugin2extension",
+	"version": "1.0.0",
+	"description": "将 Claude Code Plugin 转换为 Gemini CLI Extension 的 SubAgent",
+	"author": {
+		"name": "LostAbaddon",
+		"email": "lostabaddon@gmail.com",
+		"url": "https://lostabaddon.github.io/"
+	},
+	"license": "MIT",
+	"keywords": [
+		"converter",
+		"plugin",
+		"gemini",
+		"extension"
+	],
+	"commands": ["./commands/convert.md"]
+}
